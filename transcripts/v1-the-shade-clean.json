@@ -1,0 +1,20 @@
+[
+ {
+  "model": "",
+  "tool_calls": 1,
+  "input": 466,
+  "output": 1032
+ },
+ {
+  "tool": "look_across",
+  "arguments": "{\"start\":0,\"end\":16.4,\"count\":6}",
+  "result": "Left to right, seconds: 0.0, 3.3, 6.5, 9.8, 13.1, 16.3",
+  "picture": true
+ },
+ {
+  "model": "",
+  "tool_calls": 0,
+  "input": 1663,
+  "output": 31105
+ }
+]

@@ -1,0 +1,400 @@
+[
+ {
+  "trace_id": "4e163034e2ca4d398534a0461ec4c109",
+  "conversation_id": "dcbc212fc23a4925a033a8c67b1ccfe0"
+ },
+ {
+  "tool": "find_jumps",
+  "arguments": "{}",
+  "result": "partial: [6.4, 9.8, 12.0, 13.6, 18.2, 22.6, 26.0, 31.2, 37.8, 47.2, 55.8, 56.4, 58.6], cut or fade: [40.6, 42.6, 46.0]",
+  "picture": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicate elements in either frame. Character, river, trees, etc., are unique per frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame. 'HE WAITED...' and 'IN OLD ITALY,' are distinct.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts. Backgrounds are textured.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames. Both frames have colored backgrounds.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 137
+ },
+ {
+  "compared": 6.4,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "8727b4865bbba174",
+  "first_answers": {
+   "duplicate": "no: No duplicate elements in either frame. Character, river, trees, etc., are unique per frame.",
+   "caption_low": "no: No repeated caption words in one frame. 'HE WAITED...' and 'IN OLD ITALY,' are distinct.",
+   "vanish": "no: No flat/copied patches with straight edges covering parts. Backgrounds are textured.",
+   "blank": "no: No black frames. Both frames have colored backgrounds."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"Caption 'HIS APPLES IN' appears once per frame, no duplicates.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts of frames.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame is black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 109
+ },
+ {
+  "compared": 9.8,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "8a1c2af9f352d39b",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: Caption 'HIS APPLES IN' appears once per frame, no duplicates.",
+   "vanish": "no: No flat/copy patches with straight edges covering parts of frames.",
+   "blank": "no: No whole frame is black."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 94
+ },
+ {
+  "compared": 12.0,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "9f348bfaa073e4d1",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: No repeated caption words in one frame.",
+   "vanish": "no: No flat/copied patches with straight edges covering parts.",
+   "blank": "no: No whole frame black."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame; 'I will wait' and 'until all the' are in separate frames.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts of frames.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame is black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 117
+ },
+ {
+  "compared": 13.6,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "aca94d5740ad4b13",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: No repeated caption words in one frame; 'I will wait' and 'until all the' are in separate frames.",
+   "vanish": "no: No flat/copied patches with straight edges covering parts of frames.",
+   "blank": "no: No whole frame is black."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 18.2,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "a28ffc9efbce2726",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: No repeated caption words in one frame.",
+   "vanish": "no: No flat/copied patches with straight edges covering parts.",
+   "blank": "no: No black frames."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patch with straight edges covering part of a frame.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame is black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 102
+ },
+ {
+  "compared": 22.6,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "abe51d622f2b2f7c",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: No repeated caption words in one frame.",
+   "vanish": "no: No flat/copied patch with straight edges covering part of a frame.",
+   "blank": "no: No whole frame is black."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 26.0,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "bc1f136b189c09a5",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: No repeated caption words in one frame.",
+   "vanish": "no: No flat/copied patches with straight edges covering parts.",
+   "blank": "no: No black frames."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"Two characters (man with beard, boy) in 'before' frame; same two in 'after' frame, but not duplicated within one frame\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"Text 'STONES,' in 'before' and 'AND STEPPED RIGHT' in 'after' are separate captions, not duplicated within one frame\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"Red banner 'SHE STEPPED RIGHT IN' in 'after' frame covers part of background\", \"answer\": \"yes\"}, \"blank\": {\"what_and_where\": \"No frame is entirely black\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 155
+ },
+ {
+  "model": "{\"vanish\": {\"what_and_where\": \"No visible flat/copied patch with straight edges covering part of frame\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1135,
+  "output": 32
+ },
+ {
+  "compared": 31.2,
+  "first": {
+   "vanish": "Red banner 'SHE STEPPED RIGHT IN' in 'after' frame covers part of background"
+  },
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "881454037351b2ef",
+  "first_answers": {
+   "duplicate": "no: Two characters (man with beard, boy) in 'before' frame; same two in 'after' frame, but not duplicated within one frame",
+   "caption_low": "no: Text 'STONES,' in 'before' and 'AND STEPPED RIGHT' in 'after' are separate captions, not duplicated within one frame",
+   "vanish": "yes: Red banner 'SHE STEPPED RIGHT IN' in 'after' frame covers part of background",
+   "blank": "no: No frame is entirely black"
+  },
+  "second_answers": {
+   "vanish": "no: No visible flat/copied patch with straight edges covering part of frame"
+  }
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates. Characters and objects are single in each frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 103
+ },
+ {
+  "compared": 37.8,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "a35ef683d9dbece2",
+  "first_answers": {
+   "duplicate": "no: No duplicates. Characters and objects are single in each frame.",
+   "caption_low": "no: No repeated caption words in one frame.",
+   "vanish": "no: No flat/copied patches with straight edges covering parts.",
+   "blank": "no: No whole frame black."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in 'before' frame; character, text, background elements are singular.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"Caption 'WALKED HOME SMILING.' appears once in 'before' frame, no duplicate text.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts of 'before' frame.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"After frame is black, but 'before' frame is not blank.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 136
+ },
+ {
+  "compared": 40.6,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "b112748e835e8227",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in 'before' frame; character, text, background elements are singular.",
+   "caption_low": "no: Caption 'WALKED HOME SMILING.' appears once in 'before' frame, no duplicate text.",
+   "vanish": "no: No flat/copy patches with straight edges covering parts of 'before' frame.",
+   "blank": "no: After frame is black, but 'before' frame is not blank."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"before frame is black, after frame has character and text; no duplicate in one frame\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"after frame has 'HE STILL SAT THERE...' and 'SAT THERE,'; different places, not same words twice\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"after frame has solid brown bar and blue path; no flat/copy patch with straight edges covering part\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"before frame is black\", \"answer\": \"yes\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 134
+ },
+ {
+  "model": "{\"blank\": {\"what_and_where\": \"No black frame visible; frame has background, text, and characters.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1125,
+  "output": 31
+ },
+ {
+  "compared": 42.6,
+  "first": {
+   "blank": "before frame is black"
+  },
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "8141781287fe8dff",
+  "first_answers": {
+   "duplicate": "no: before frame is black, after frame has character and text; no duplicate in one frame",
+   "caption_low": "no: after frame has 'HE STILL SAT THERE...' and 'SAT THERE,'; different places, not same words twice",
+   "vanish": "no: after frame has solid brown bar and blue path; no flat/copy patch with straight edges covering part",
+   "blank": "yes: before frame is black"
+  },
+  "second_answers": {
+   "blank": "no: No black frame visible; frame has background, text, and characters."
+  }
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"before frame: man holding bag; after frame: two characters on rug\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"before frame: 'HE STILL SAT THERE...' text; after frame: 'So I shouldn't' text\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"before frame: no flat patch; after frame: blue rectangle on wall\", \"answer\": \"yes\"}, \"blank\": {\"what_and_where\": \"no frame is black\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 124
+ },
+ {
+  "model": "{\"vanish\": {\"what_and_where\": \"No visible flat/copied patch with straight edges covering part of frame\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1135,
+  "output": 32
+ },
+ {
+  "compared": 46.0,
+  "first": {
+   "vanish": "before frame: no flat patch; after frame: blue rectangle on wall"
+  },
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "a36eb9d952715155",
+  "first_answers": {
+   "duplicate": "no: before frame: man holding bag; after frame: two characters on rug",
+   "caption_low": "no: before frame: 'HE STILL SAT THERE...' text; after frame: 'So I shouldn't' text",
+   "vanish": "yes: before frame: no flat patch; after frame: blue rectangle on wall",
+   "blank": "no: no frame is black"
+  },
+  "second_answers": {
+   "vanish": "no: No visible flat/copied patch with straight edges covering part of frame"
+  }
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 98
+ },
+ {
+  "compared": 47.2,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "9854f46256f0538f",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: No repeated caption words in one frame.",
+   "vanish": "no: No flat/copy patches with straight edges covering parts.",
+   "blank": "no: No whole frame black."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 55.8,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "9fd4a1bafe9d0ccc",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: No repeated caption words in one frame.",
+   "vanish": "no: No flat/copy patches with straight edges covering parts.",
+   "blank": "no: No black frames."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates. Characters and objects are single in each frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"Caption words are split between frames, not duplicated within one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 107
+ },
+ {
+  "compared": 56.4,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "9c05ac7b2815233b",
+  "first_answers": {
+   "duplicate": "no: No duplicates. Characters and objects are single in each frame.",
+   "caption_low": "no: Caption words are split between frames, not duplicated within one frame.",
+   "vanish": "no: No flat/copy patches with straight edges covering parts.",
+   "blank": "no: No black frames."
+  },
+  "second_answers": {}
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 58.6,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false,
+  "judge_span_id": "91577e66535b342b",
+  "first_answers": {
+   "duplicate": "no: No duplicates visible in either frame.",
+   "caption_low": "no: No repeated caption words in one frame.",
+   "vanish": "no: No flat/copy patches with straight edges covering parts.",
+   "blank": "no: No black frames."
+  },
+  "second_answers": {}
+ }
+]

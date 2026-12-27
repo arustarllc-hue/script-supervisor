@@ -1,0 +1,252 @@
+[
+ {
+  "tool": "find_jumps",
+  "arguments": "{}",
+  "result": "partial: [6.4, 9.8, 12.0, 13.6, 18.2, 22.6, 26.0, 31.2, 37.8, 47.2, 55.8, 56.4, 58.6], cut or fade: [40.6, 42.6, 46.0]",
+  "picture": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicate elements in either frame. Before: character, river, trees, house. After: river, trees, house, text. All are\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"Before: 'HE WAITED ALL DAY FOR THE RIVER TO STOP' (top). After: 'IN OLD ITALY,' (bottom). No repeated words in one frame\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"Before: no flat patches. After: no flat patches. Both frames have textured background\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"Both frames have visible content (text, character, landscape). No black frames\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 168
+ },
+ {
+  "compared": 6.4,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 9.8,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 94
+ },
+ {
+  "compared": 12.0,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 13.6,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 18.2,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patch with straight edges covering part of a frame.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame is black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 98
+ },
+ {
+  "compared": 22.6,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 26.0,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"Before frame: two characters near river; after frame: two characters near river. No duplicate within one frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"Before frame: 'STONES,' text; after frame: 'AND STEPPED RIGHT' text. No duplicate caption words within one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"After frame has red banner 'SHE STEPPED RIGHT IN' and text 'AND STEPPED RIGHT'\u2014no flat/copy patch with straight edges.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"Both frames have visible content; no black frame.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 161
+ },
+ {
+  "compared": 31.2,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates. Characters and objects are single in each frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copied patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 103
+ },
+ {
+  "compared": 37.8,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in 'before' frame; character, text, background elements are singular.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"Caption 'WALKED HOME SMILING.' appears once in 'before' frame, no duplicate text.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts of 'before' frame.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"After frame is black, but 'before' frame is not blank.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 136
+ },
+ {
+  "compared": 40.6,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"before frame is black, after frame has character and text; no duplicate in one frame\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"after frame has 'HE STILL SAT THERE...' and 'SAT THERE,'; different places, not same words twice\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"after frame has solid brown bar and blue path; no flat/copy patch with straight edges covering part\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"before frame is black\", \"answer\": \"yes\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 134
+ },
+ {
+  "model": "{\"blank\": {\"what_and_where\": \"No black frame visible; frame has background, text, and characters.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1125,
+  "output": 31
+ },
+ {
+  "compared": 42.6,
+  "first": {
+   "blank": "before frame is black"
+  },
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"before frame: man holding bag; after frame: two characters on rug\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"before frame: 'HE STILL SAT THERE...' text; after frame: 'So I shouldn't' text\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"before frame: no flat patch; after frame: blue rectangle on wall\", \"answer\": \"yes\"}, \"blank\": {\"what_and_where\": \"no frame is black\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 124
+ },
+ {
+  "model": "{\"vanish\": {\"what_and_where\": \"No visible flat/copied patch with straight edges covering part of frame\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1135,
+  "output": 32
+ },
+ {
+  "compared": 46.0,
+  "first": {
+   "vanish": "before frame: no flat patch; after frame: blue rectangle on wall"
+  },
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No whole frame black.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 98
+ },
+ {
+  "compared": 47.2,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 55.8,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates. Characters and objects are single in each frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"Caption words are split between frames, not duplicated within one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 107
+ },
+ {
+  "compared": 56.4,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ },
+ {
+  "model": "{\"duplicate\": {\"what_and_where\": \"No duplicates visible in either frame.\", \"answer\": \"no\"}, \"caption_low\": {\"what_and_where\": \"No repeated caption words in one frame.\", \"answer\": \"no\"}, \"vanish\": {\"what_and_where\": \"No flat/copy patches with straight edges covering parts.\", \"answer\": \"no\"}, \"blank\": {\"what_and_where\": \"No black frames.\", \"answer\": \"no\"}}",
+  "tool_calls": 0,
+  "finish_reason": "stop",
+  "thinking": "",
+  "input": 1223,
+  "output": 97
+ },
+ {
+  "compared": 58.6,
+  "first": {},
+  "agreed": {},
+  "fade_at_the_end": false
+ }
+]
